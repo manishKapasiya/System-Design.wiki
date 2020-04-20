@@ -20,4 +20,19 @@ Brief :
 8) Active-Active or Active-Passive LB
 9) TCP 80, 443 , 3306
 10) Speed of Cache vs Database (SQL or NoSQL) 
-11) 
+
+Review the Scalability article :
+1) Clones : 
+* Every server contains exactly the same codebase and does not store any user-related data, like sessions or profile pictures, on local disc or memory.
+* Capistrano
+2) Database : 
+* SQL : Master Slave , Sharding, Denormalization, SQL Tuning.
+* NoSQL : 
+3) Cache :
+* MemCached
+* Redis
+4) Asynchronous : 
+* RabbitMQ
+* ActiveMQ
+* Kafka
+ 
