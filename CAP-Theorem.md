@@ -9,3 +9,20 @@ With multiple copies of the same data, we are faced with options on how to synch
 * Eventual Consistency : After a write, reads will eventually see it (typically within milliseconds). Data is replicated asynchronously. This approach is seen in systems such as DNS and email.
 * Strong Consistency : After a write, reads will see it. Data is replicated synchronously.This approach is seen in file systems and RDBMSes. Strong consistency works well in systems that need transactions.
 
+Availability Patterns : 
+* fail-over and replication
+* Fail - over : Active Passive and Active Active
+* Active Passive : Also known as Master slave failover. Only active server handles the traffic.
+* Active Active : Both servers take the traffic, spreading the load b/w them. Master-Master failover.
+* Disadvantage : Potential loss of data.
+* Replication : Master-slave and Master-Master
+* Availability in parallel vs in sequence
+
+DNS : Domain Name System
+CDN : Content Delivery Network
+* Your servers do not have to serve requests that the CDN fulfills
+* Push CDNs
+* Pull CDNs
+* Akamai
+* 
+
