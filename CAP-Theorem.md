@@ -23,6 +23,10 @@ CDN : Content Delivery Network
 * Your servers do not have to serve requests that the CDN fulfills
 * Push CDNs
 * Pull CDNs
-* Akamai
-* 
+* Akamai vs Amazon CloudFront
+Load Balancer : 
+* Preventing requests from going to unhealthy servers, Preventing overloading resources, Helping eliminate single points of failure.
+* SSL termination, Session persistence.
+* Random, Least loaded, Session/cookies, Round robin or weighted round robin, Layer4 and Layer7.
+
 
